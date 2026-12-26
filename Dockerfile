@@ -1,6 +1,6 @@
 # Builds QuantumNous/new-api from source with a blocking announcement dialog
 # (overlay/notice-gate.tsx) patched into the web UI root. Bump NEWAPI_REF to upgrade.
-ARG NEWAPI_REF=v1.0.0-rc.52
+ARG NEWAPI_REF=v1.0.0-rc.53
 
 FROM alpine/git AS src
 ARG NEWAPI_REF
